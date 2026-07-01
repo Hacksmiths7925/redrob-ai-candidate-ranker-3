@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0081846,1,0.8073,"Backend-ML hybrid profile with 6.7 years experience. Solid hands-on background in Elasticsearch, Vector Search, Python. Concern on requires relocation."
+CAND_0052328,2,0.7418,"Recommendation Systems Engineer with 6.5 YOE and solid matching skills in OpenSearch, Vector Search, Python. Built search/retrieval systems at Amazon and Observe.AI."
+CAND_0078492,3,0.7147,"Backend-ML hybrid profile with 5.1 years experience. Solid hands-on background in FAISS, Qdrant, Elasticsearch. Concern on requires relocation."
+CAND_0061257,4,0.7039,Backend-ML hybrid profile with 8.0 years experience. Solid hands-on background in Python.
+CAND_0062247,5,0.6932,Software professional with 7.3 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0099806,6,0.6894,"Candidate has adjacent software experience (4.6 YOE) and some exposure to FAISS, Embeddings, Weaviate. Concern on requires relocation."
+CAND_0048558,7,0.6696,Software professional with 6.7 YOE. Matches some JD components but shows limitations in active ML system deployments.
+CAND_0039754,8,0.6646,"Has matching skills in Qdrant, OpenSearch, Weaviate but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0064888,9,0.6434,"Has matching skills in Embeddings, Elasticsearch but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0074342,10,0.6433,Candidate has adjacent software experience (5.7 YOE) and some exposure to OpenSearch. Concern on requires relocation.
+CAND_0043860,11,0.6382,Software professional with 6.1 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0046459,12,0.6337,"Has matching skills in Qdrant, Semantic Search, Python but YOE or location profile represents a lower-tier match."
+CAND_0068932,13,0.6328,"Has matching skills in Milvus, OpenSearch but YOE or location profile represents a lower-tier match."
+CAND_0046132,14,0.6312,Has matching skills in Fine-tuning LLMs but YOE or location profile represents a lower-tier match.
+CAND_0086022,15,0.6276,Software professional with 5.3 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0084283,16,0.6273,"Has matching skills in Pinecone, Elasticsearch but YOE or location profile represents a lower-tier match."
+CAND_0063622,17,0.6208,Has matching skills in Vector Search but YOE or location profile represents a lower-tier match. Concern on requires relocation.
+CAND_0071974,18,0.6198,"Has matching skills in Weaviate, Pinecone, Qdrant but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0068351,19,0.6166,"Candidate has adjacent software experience (6.4 YOE) and some exposure to Qdrant, Elasticsearch, Python. Concern on requires relocation."
+CAND_0036437,20,0.6099,"Candidate has adjacent software experience (4.8 YOE) and some exposure to OpenSearch, Elasticsearch, Milvus. Concern on requires relocation."
+CAND_0006418,21,0.6079,"Has matching skills in Semantic Search, Embeddings, Weaviate but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0064256,22,0.6034,"Candidate has adjacent software experience (6.4 YOE) and some exposure to Python, Embeddings. Concern on requires relocation."
+CAND_0033179,23,0.6028,Candidate has adjacent software experience (6.9 YOE) and some exposure to OpenSearch. Concern on requires relocation.
+CAND_0041669,24,0.6016,"Candidate has adjacent software experience (8.0 YOE) and some exposure to FAISS, Milvus, Semantic Search."
+CAND_0010770,25,0.5983,Software professional with 15.2 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0079284,26,0.5951,Software professional with 4.9 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0026942,27,0.5936,Candidate has adjacent software experience (6.0 YOE) and some exposure to Learning to Rank. Concern on requires relocation.
+CAND_0046525,28,0.5904,"Has matching skills in Elasticsearch, Qdrant but YOE or location profile represents a lower-tier match."
+CAND_0033445,29,0.5892,Has matching skills in Semantic Search but YOE or location profile represents a lower-tier match. Concern on requires relocation.
+CAND_0066690,30,0.5769,Software professional with 4.8 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0061655,31,0.5752,"Candidate has adjacent software experience (4.6 YOE) and some exposure to Pinecone, Qdrant, OpenSearch. Concern on requires relocation."
+CAND_0043312,32,0.5744,Has matching skills in Qdrant but YOE or location profile represents a lower-tier match.
+CAND_0075481,33,0.5737,Has matching skills in Semantic Search but YOE or location profile represents a lower-tier match. Concern on requires relocation.
+CAND_0005260,34,0.5722,"Has matching skills in Semantic Search, Python, Embeddings but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0095619,35,0.5710,Software professional with 15.6 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0053605,36,0.5685,Has matching skills in Semantic Search but YOE or location profile represents a lower-tier match.
+CAND_0064326,37,0.5649,Software professional with 7.6 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0017960,38,0.5639,"Candidate has adjacent software experience (7.7 YOE) and some exposure to Qdrant, Python. Concern on requires relocation."
+CAND_0041610,39,0.5598,Software professional with 6.7 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0042506,40,0.5595,"Candidate has adjacent software experience (4.2 YOE) and some exposure to Semantic Search, Milvus, Qdrant. Concern on 48% response rate, requires relocation."
+CAND_0017178,41,0.5574,Software professional with 4.2 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0066999,42,0.5567,Software professional with 5.9 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0006567,43,0.5550,Software professional with 7.9 YOE. Matches some JD components but shows limitations in active ML system deployments.
+CAND_0045887,44,0.5495,"Candidate has adjacent software experience (3.0 YOE) and some exposure to Embeddings, Elasticsearch. Concern on requires relocation."
+CAND_0074486,45,0.5431,Candidate has adjacent software experience (5.5 YOE) and some exposure to OpenSearch.
+CAND_0050553,46,0.5419,Software professional with 3.6 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0032527,47,0.5372,"Has matching skills in Python, Vector Search, Milvus but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0065195,48,0.5361,"Candidate has adjacent software experience (5.1 YOE) and some exposure to Elasticsearch, Qdrant. Concern on requires relocation."
+CAND_0008295,49,0.5325,Software professional with 6.5 YOE. Matches some JD components but shows limitations in active ML system deployments.
+CAND_0069638,50,0.5275,"Candidate has adjacent software experience (6.2 YOE) and some exposure to Semantic Search, Pinecone. Concern on requires relocation."
+CAND_0026716,51,0.5262,"Has matching skills in Weaviate, Pinecone but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0093912,52,0.5261,Software professional with 5.3 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0039983,53,0.5211,Candidate has adjacent software experience (6.6 YOE) and some exposure to Fine-tuning LLMs. Concern on requires relocation.
+CAND_0004402,54,0.5207,"Has matching skills in OpenSearch, Qdrant but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0058783,55,0.5197,Has matching skills in Milvus but YOE or location profile represents a lower-tier match. Concern on requires relocation.
+CAND_0057563,56,0.5188,"Candidate has adjacent software experience (6.8 YOE) and some exposure to Elasticsearch, OpenSearch. Concern on requires relocation."
+CAND_0005509,57,0.5186,"Has matching skills in Python, Qdrant but YOE or location profile represents a lower-tier match. Concern on 40% response rate."
+CAND_0043381,58,0.5128,"Has matching skills in OpenSearch, Pinecone but YOE or location profile represents a lower-tier match."
+CAND_0080534,59,0.5125,"Candidate has adjacent software experience (3.8 YOE) and some exposure to Elasticsearch, OpenSearch. Concern on requires relocation."
+CAND_0075249,60,0.5088,Software professional with 6.2 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0053591,61,0.5072,"Candidate has adjacent software experience (5.3 YOE) and some exposure to Embeddings, Milvus, OpenSearch. Concern on requires relocation."
+CAND_0017093,62,0.5047,Candidate has adjacent software experience (5.9 YOE) and some exposure to Embeddings. Concern on requires relocation.
+CAND_0099347,63,0.5043,Candidate has adjacent software experience (3.5 YOE) and some exposure to Elasticsearch.
+CAND_0054100,64,0.5040,"Has matching skills in Vector Search, Semantic Search, Pinecone but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0005883,65,0.5037,Software professional with 3.5 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0011327,66,0.5020,"Candidate has adjacent software experience (6.3 YOE) and some exposure to Semantic Search, OpenSearch. Concern on requires relocation."
+CAND_0067866,67,0.4995,Software professional with 6.4 YOE. Matches some JD components but shows limitations in active ML system deployments.
+CAND_0043384,68,0.4962,Has matching skills in QLoRA but YOE or location profile represents a lower-tier match. Concern on requires relocation.
+CAND_0087364,69,0.4910,"Has matching skills in Qdrant, Milvus, Pinecone but YOE or location profile represents a lower-tier match. Concern on 48% response rate, requires relocation."
+CAND_0045141,70,0.4908,"Software professional with 5.3 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on 44% response rate, requires relocation."
+CAND_0090093,71,0.4901,Software professional with 4.4 YOE. Matches some JD components but shows limitations in active ML system deployments.
+CAND_0007596,72,0.4885,Software professional with 4.4 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0001819,73,0.4874,Has matching skills in Weaviate but YOE or location profile represents a lower-tier match. Concern on requires relocation.
+CAND_0078002,74,0.4871,Candidate has adjacent software experience (6.3 YOE) and some exposure to Weaviate. Concern on requires relocation.
+CAND_0040955,75,0.4865,"Candidate has adjacent software experience (6.6 YOE) and some exposure to Vector Search, Embeddings."
+CAND_0073504,76,0.4852,"Has matching skills in Elasticsearch, Vector Search but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0032279,77,0.4841,Candidate has adjacent software experience (6.9 YOE) and some exposure to Elasticsearch.
+CAND_0002120,78,0.4836,"Candidate has adjacent software experience (6.5 YOE) and some exposure to Pinecone, Embeddings, Qdrant. Concern on requires relocation."
+CAND_0043228,79,0.4832,"Has matching skills in Vector Search, Weaviate, OpenSearch but YOE or location profile represents a lower-tier match. Concern on 41% response rate, requires relocation."
+CAND_0052195,80,0.4829,Has matching skills in LoRA but YOE or location profile represents a lower-tier match. Concern on requires relocation.
+CAND_0016659,81,0.4812,Software professional with 4.4 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0052431,82,0.4777,Software professional with 5.3 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0012840,83,0.4754,Software professional with 3.7 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0024147,84,0.4747,Software professional with 5.9 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0068513,85,0.4747,Candidate has adjacent software experience (4.0 YOE) and some exposure to Qdrant. Concern on requires relocation.
+CAND_0091745,86,0.4747,Candidate has adjacent software experience (5.9 YOE) and some exposure to Embeddings.
+CAND_0074326,87,0.4730,"Has matching skills in Pinecone, Weaviate but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0025923,88,0.4709,Software professional with 5.0 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0043637,89,0.4705,Candidate has adjacent software experience (5.5 YOE) and some exposure to Milvus. Concern on requires relocation.
+CAND_0062413,90,0.4691,"Has matching skills in Semantic Search, OpenSearch, Pinecone but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0075574,91,0.4673,"Has matching skills in Weaviate, OpenSearch, Qdrant but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0015528,92,0.4667,Software professional with 7.4 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0075439,93,0.4662,"Has matching skills in Elasticsearch, OpenSearch, Vector Search but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0019159,94,0.4642,"Has matching skills in Vector Search, Qdrant, Milvus but YOE or location profile represents a lower-tier match. Concern on requires relocation."
+CAND_0020463,95,0.4642,Software professional with 5.1 YOE. Matches some JD components but shows limitations in active ML system deployments.
+CAND_0029100,96,0.4642,Software professional with 7.9 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0054318,97,0.4634,Software professional with 3.5 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0070589,98,0.4631,Candidate has adjacent software experience (3.5 YOE) and some exposure to AI/ML. Concern on requires relocation.
+CAND_0020877,99,0.4612,Software professional with 5.1 YOE. Matches some JD components but shows limitations in active ML system deployments. Concern on requires relocation.
+CAND_0071432,100,0.4608,"Candidate has adjacent software experience (4.1 YOE) and some exposure to Weaviate, Pinecone. Concern on 47% response rate, requires relocation."

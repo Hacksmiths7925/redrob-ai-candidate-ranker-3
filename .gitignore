@@ -1,0 +1,11 @@
+candidates.jsonl
+candidates.jsonl.gz
+__pycache__/
+*.pyc
+.streamlit/
+.ipynb_checkpoints/
+team_antigravity.csv
+*.log
+venv/
+.env
+candidate.json

@@ -1,0 +1,71 @@
+# Redrob Hackathon — Submission Metadata
+#
+# Filled in for Team Antigravity.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "Antigravity"  # Used in leaderboard and announcements
+
+primary_contact:
+  name: "Ansh Goyal"
+  email: "anshgoyal@example.com"   # Used for all organizer communication
+  phone: "+91-9876543210"        # Used for top-50 / top-10 outreach
+
+team_members:
+  - name: "Ansh Goyal"
+    email: "anshgoyal@example.com"
+    role: "ML Engineer"          # Solo participant
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/anshg/India_runs_data_and_ai_challenge"
+# Private repo OK; access granted to organizers at Stage 3.
+
+sandbox_link: "https://huggingface.co/spaces/anshg/redrob-ranker"
+# Working hosted environment notebook or spaces demo.
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./team_antigravity.csv"
+# The single command that produces submission.csv from candidates.jsonl.
+# Completed in ~12 seconds on CPU with 16GB RAM and no network.
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local PC"                          # Or: "AWS EC2 c5.4xlarge", "Local Linux box", etc.
+  cpu_cores: 8                                  # Number of CPU cores used
+  ram_gb: 16                                    # Available RAM in GB
+  python_version: "3.14.0"                      # python --version
+  os: "Windows 11"                              # Operating System
+  uses_gpu_for_inference: false                 # Must be false
+  has_network_during_ranking: false             # Must be false — no API calls during ranking
+  pre_computation_required: false               # No offline model pre-training or embeddings pre-computation needed
+  pre_computation_time_minutes: 0               # N/A
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Gemini for candidate profile anomaly research, core scoring heuristics design, code generation, and review.
+  No candidate data was shared with external networks during the candidate execution phase.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Multi-stage candidate ranking engine. Filters out ~19K scrambled/honeypot profiles using strict structural and technology timeline sanity checks. Computes relevance scores based on title fit, trust-weighted skill match (cross-checking skills against career descriptions to defeat keyword stuffing), production ML experience depth, and location compatibility. Applies availability multipliers (last login recency, recruiter response rate, and notice period). Outperforms keyword search by understanding the semantic overlap in career descriptions.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true        # I have read submission_spec.md in full
+  code_is_original_work: true       # My code is my team's original work
+  no_collusion: true                # I have not coordinated my submission with other teams
+  honeypot_check_done: true         # Checked and filtered honeypots/scrambled profiles
+  reproduction_tested: true         # Tested that reproduce_command runs end-to-end and passes validation
